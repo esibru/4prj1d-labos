@@ -10,7 +10,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Laboratoires de gestion de projet',
+  title: 'Gestion de projet',
   tagline: 'Développement d\'une application Java',
   favicon: 'img/favicon.ico',
 
@@ -43,6 +43,7 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          routeBasePath: '/',
         },
         blog: false,
         theme: {
@@ -58,19 +59,11 @@ const config = {
       // Replace with your project's social card
       image: 'img/docusaurus-social-card.jpg',
       navbar: {
-        title: 'Introduction',
+        title: 'PRJ1d - Gestion de projet 1',
         logo: {
           alt: 'Logo',
           src: 'img/logo.jpg',
         },
-        items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Travaux dirigés',
-          },
-        ],
       },
       footer: {
         style: 'dark',
@@ -79,11 +72,11 @@ const config = {
             title: 'Ressources',
             items: [
               {
-                label: 'poEsi',
+                label: 'poEsi / poesi.esi-bru.be',
                 href: 'https://poesi.esi-bru.be',
               },
               {
-                label: 'git.esi-bru',
+                label: 'gitesi / git.esi-bru.be',
                 href: 'https://git.esi-bru.be/',
               },
             ],
@@ -98,7 +91,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} HE2B, ESI. Built with Docusaurus.`,
+        copyright: `© 2025-${new Date().getFullYear()} HE2B - D2IT - ESI 🩵<br/>Built with Docusaurus`,
       },
       prism: {
         theme: prismThemes.github,

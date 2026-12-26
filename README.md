@@ -1,12 +1,12 @@
 # Projet Docusaurus - Laboratoires 4PRJ1D
 
 Ce projet contient les énoncés des laboratoires de l'unité 4PRJ1D.
-Docusaurus est utilisé comme générateur de site statique et le résultat est déployé automatiquement
-via GitHub Pages.
+Docusaurus est utilisé comme générateur de site statique et le résultat est déployé automatiquement via GitHub Pages.
 
 ## URL de publication
 
-Le résultat de ce projet est disponible en ligne sur : https://esibru.github.io/4prj1d-labos/
+Le résultat de ce projet est disponible en ligne sur :  
+https://esibru.github.io/4prj1d-labos/
 
 ## Comment collaborer ?
 
